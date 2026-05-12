@@ -62,6 +62,7 @@ Combines content-based and collaborative filtering for improved results.
 
 # Project Structure
 
+``` id="wpr7e4"
 book-recommender/
 │
 ├── app.py
